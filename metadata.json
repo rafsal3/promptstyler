@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PromptStyler",
+  "description": "A minimalistic, offline-first browser app for creating and managing style objects (characters, places, objects, styles) and composing prompts for consistent AI video creation.",
+  "requestFramePermissions": []
+}
